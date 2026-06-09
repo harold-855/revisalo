@@ -1,0 +1,19 @@
+{
+  "name": "cinemax-spa",
+  "version": "1.0.0",
+  "description": "SPA de gestión de funciones y reservas de cine — Prueba de desempeño JavaScript",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "backend": "json-server --watch db.json --port 3001"
+  },
+  "dependencies": {
+    "json-server": "^1.0.0-beta.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.0"
+  }
+}

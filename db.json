@@ -1,0 +1,93 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Administrador",
+      "email": "admin@cinemax.com",
+      "password": "Admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Carlos Ruiz",
+      "email": "carlos@cinemax.com",
+      "password": "User123",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "Laura Gómez",
+      "email": "laura@cinemax.com",
+      "password": "User123",
+      "role": "user"
+    }
+  ],
+  "shows": [
+    {
+      "id": 1,
+      "movie": "Dune: Parte Dos",
+      "room": "Sala IMAX 1",
+      "date": "2026-06-15",
+      "hour": "19:00",
+      "totalCapacity": 120,
+      "availableSeats": 95,
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "movie": "Oppenheimer",
+      "room": "Sala 3D 2",
+      "date": "2026-06-15",
+      "hour": "21:30",
+      "totalCapacity": 80,
+      "availableSeats": 80,
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "movie": "Spider-Man: No Way Home",
+      "room": "Sala 2D 3",
+      "date": "2026-06-16",
+      "hour": "17:00",
+      "totalCapacity": 100,
+      "availableSeats": 60,
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "movie": "Barbie",
+      "room": "Sala 2D 4",
+      "date": "2026-06-14",
+      "hour": "15:00",
+      "totalCapacity": 90,
+      "availableSeats": 90,
+      "status": "cancelled"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "userId": 2,
+      "showId": 1,
+      "ticketCount": 2,
+      "reservationDate": "2026-06-10",
+      "status": "confirmed"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "showId": 1,
+      "ticketCount": 3,
+      "reservationDate": "2026-06-10",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "showId": 3,
+      "ticketCount": 1,
+      "reservationDate": "2026-06-11",
+      "status": "pending"
+    }
+  ]
+}
